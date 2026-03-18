@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GenFX Studio",
+  "description": "Real-time generative graphics featuring Segmented Chromatic Light Dispersion and Botanical ASCII Glitch Canvas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
